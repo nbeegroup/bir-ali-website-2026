@@ -262,7 +262,7 @@ export function HomePage() {
         </Column>
       </section>
 
-      <section className="site-section">
+      {/* <section className="site-section">
         <Column maxWidth={88} gap="32" className="reveal-in delay-2">
           <Row horizontal="between" vertical="end" gap="24" wrap>
             <SectionHeading eyebrow={homeSections.blog.eyebrow} title={homeSections.blog.title} />
@@ -295,7 +295,7 @@ export function HomePage() {
             ))}
           </Grid>
         </Column>
-      </section>
+      </section> */}
 
       <section className="site-section">
         <Column maxWidth={88} padding="40" gap="24" className="final-cta reveal-in">

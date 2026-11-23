@@ -26,7 +26,7 @@ export const navItems = [
   { label: "Branches", href: "/branches" },
   { label: "Gallery", href: "/gallery" },
   { label: "Testimonials", href: "/testimonials" },
-  { label: "Blog", href: "/blog" },
+  // { label: "Blog", href: "/blog" },
   { label: "Licensing", href: "https://wp.birali.my/licensing" },
   { label: "Contact", href: "/contact" },
 ];
