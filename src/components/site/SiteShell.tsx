@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
-import { navItems, site } from "@/resources/mockData";
+import { navItems, site } from "@/resources/data";
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();

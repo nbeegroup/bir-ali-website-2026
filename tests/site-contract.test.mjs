@@ -6,10 +6,10 @@ import test from "node:test";
 const root = process.cwd();
 const read = (file) => readFileSync(path.join(root, file), "utf8");
 
-test("mock data resource defines the Bir Ali Preschool brand and required pages", () => {
-  const contentPath = "src/resources/mockData.js";
+test("data resource defines the Bir Ali Preschool brand and required pages", () => {
+  const contentPath = "src/resources/data.js";
 
-  assert.equal(existsSync(path.join(root, contentPath)), true, "mockData.js should exist");
+  assert.equal(existsSync(path.join(root, contentPath)), true, "data.js should exist");
 
   const content = read(contentPath);
   const requiredCopy = ["Bir Ali Preschool", "The Sunnah Preschool", "Jom Didik Anak Ikut Sunnah"];

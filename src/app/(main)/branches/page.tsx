@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 import { BranchesDirectory } from "@/components/site";
 import type { Branch } from "@/resources/data.types";
-import { branches } from "@/resources/mockData";
+import { branches } from "@/resources/data";
 import { createPageMetadata, meta } from "@/resources/seo";
 
 export const metadata: Metadata = createPageMetadata(meta.branches);

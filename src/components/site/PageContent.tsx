@@ -11,7 +11,7 @@ import {
   pageIntro,
   site,
   testimonials,
-} from "@/resources/mockData";
+} from "@/resources/data";
 
 import type { PageKey } from "@/resources/data.types";
 

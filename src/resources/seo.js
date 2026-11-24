@@ -1,4 +1,4 @@
-import { hero, pageIntro } from "./mockData.js";
+import { hero, pageIntro } from "./data.js";
 
 export const baseURL = "https://birali.my";
 

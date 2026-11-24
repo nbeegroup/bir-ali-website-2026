@@ -8,7 +8,7 @@ import { HiArrowLeft, HiOutlineExternalLink } from "react-icons/hi";
 
 import { BranchGallery, BranchMap, BranchPreviewPhoto } from "@/components/site";
 import type { Branch } from "@/resources/data.types";
-import { branches } from "@/resources/mockData";
+import { branches } from "@/resources/data";
 import { createPageMetadata, defaultPreviewPhoto } from "@/resources/seo";
 
 type BranchPageProps = {

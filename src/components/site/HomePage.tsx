@@ -13,7 +13,7 @@ import {
   site,
   stats,
   featuredTestimonials,
-} from "@/resources/mockData";
+} from "@/resources/data";
 
 import { GalleryPreview } from "./GalleryPreview";
 import { SectionHeading } from "./SectionHeading";

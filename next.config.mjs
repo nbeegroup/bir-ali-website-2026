@@ -1,4 +1,4 @@
-import { redirects as redirectEntries } from "./src/resources/mockData.js";
+import { redirects as redirectEntries } from "./src/resources/data.js";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
